@@ -1,0 +1,155 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Пицца - история и виды</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+h1 {
+    color: #d35400;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+table {
+    margin: 10px 0;
+}
+
+table[border="1"] {
+    border: 2px solid #e67e22 !important;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table[border="1"] td {
+    padding: 10px;
+    border: 1px solid #f39c12;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin: 10px 0;
+}
+
+table align[right] {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+table align[left] {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+br {
+    margin: 15px 0;
+}
+
+br[align="right"] {
+    display: block;
+    text-align: right;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-top: 20px;
+}
+
+
+body > table:first-of-type + br + text {
+    display: block;
+    margin: 20px 0;
+    text-align: justify;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    table align[right],
+    table align[left] {
+        float: none;
+        margin: 10px auto;
+        display: block;
+        text-align: center;
+    }
+    
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+}
+
+/* Стили для email */
+br[align="right"]::after {
+    content: "✉️ ";
+    margin-right: 5px;
+}
+
+/* Украшения для пиццы */
+h1::before, h1::after {
+    content: "🍕";
+    margin: 0 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 align="center">Пицца</h1>
+        
+        <div class="content">
+            <table align="right">
+                <tr>
+                    <td>
+                        <img src="pizza.webp" alt="Пицца" />
+                        <table border="1" cellspacing="0" width="480">
+                            <tr><td>Виды пиццы</td></tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            
+            <p>У пиццы существует много видов: маргарита, пепперони, 4 сыра, цыпленок кари и много других. До 1830 года пицца принималась в пищу под открытым небом в пекарнях. Некоторые пиццерии и сейчас придерживаются этой традиции. Можно наслаждаться напитком вместе с пиццей, обёрнутой в бумагу. Сейчас пица является одним из главных блюд Италии.</p>
+            
+            <br align="right">sadovskiyalesha@gmail.com
+            
+            <table align="left">
+                <tr>
+                    <td>
+                        <img src="bar.webp" alt="Бар" />
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
